@@ -1,0 +1,938 @@
+[
+  {
+    "category": "General Information",
+    "question": "What is Lumora AI?",
+    "answer": "Lumora AI is an intelligent FAQ and customer-support assistant. It searches a curated knowledge base using natural-language processing and semantic similarity to return the most relevant answer.",
+    "variations": [
+      "Please tell me: What is Lumora AI?",
+      "Could you tell me what is Lumora AI?"
+    ]
+  },
+  {
+    "category": "General Information",
+    "question": "What does Lumora do?",
+    "answer": "Lumora helps customers find accurate answers quickly, explores frequently asked questions, and gives support teams insight into common customer needs.",
+    "variations": [
+      "Please tell me: What does Lumora do?",
+      "Could you tell me what does Lumora do?"
+    ]
+  },
+  {
+    "category": "General Information",
+    "question": "Who can use Lumora?",
+    "answer": "Anyone visiting a business that uses Lumora can ask questions. Support teams can use its knowledge-base and analytics views to understand what customers need.",
+    "variations": [
+      "Please tell me: Who can use Lumora?",
+      "I have a question: Who can use Lumora?"
+    ]
+  },
+  {
+    "category": "General Information",
+    "question": "Is Lumora available all day?",
+    "answer": "The FAQ assistant is available whenever the website and its backend are running. For human assistance, use the support contact details published by the business.",
+    "variations": [
+      "Please tell me: Is Lumora available all day?",
+      "I have a question: Is Lumora available all day?"
+    ]
+  },
+  {
+    "category": "General Information",
+    "question": "Which languages does Lumora understand?",
+    "answer": "This demo knowledge base is written in English. The matching pipeline can be extended with multilingual embeddings or language-specific preprocessing.",
+    "variations": [
+      "Please tell me: Which languages does Lumora understand?",
+      "I have a question: Which languages does Lumora understand?"
+    ]
+  },
+  {
+    "category": "General Information",
+    "question": "Can I speak naturally to the assistant?",
+    "answer": "Yes. Ask in everyday language, use a complete sentence, or phrase your question in your own words. Lumora compares the meaning-related terms with its FAQ knowledge base.",
+    "variations": [
+      "Please tell me: Can I speak naturally to the assistant?",
+      "I have a question: Can I speak naturally to the assistant?"
+    ]
+  },
+  {
+    "category": "General Information",
+    "question": "Does Lumora use artificial intelligence?",
+    "answer": "Yes. The demo uses TF-IDF text features and cosine similarity to rank FAQ entries against a submitted question.",
+    "variations": [
+      "Please tell me: Does Lumora use artificial intelligence?",
+      "I have a question: Does Lumora use artificial intelligence?"
+    ]
+  },
+  {
+    "category": "General Information",
+    "question": "Can Lumora connect me to a person?",
+    "answer": "If the knowledge base cannot answer confidently, Lumora recommends contacting the support team. Configure your organisation's real support email or help desk before launch.",
+    "variations": [
+      "Please tell me: Can Lumora connect me to a person?",
+      "I have a question: Can Lumora connect me to a person?"
+    ]
+  },
+  {
+    "category": "General Information",
+    "question": "Is this a real product or a demo?",
+    "answer": "This project is a working demonstration of an FAQ assistant. Before commercial deployment, add your organisation's policies, verified support contacts, authentication, monitoring, and production hosting.",
+    "variations": [
+      "Please tell me: Is this a real product or a demo?",
+      "I have a question: Is this a real product or a demo?"
+    ]
+  },
+  {
+    "category": "General Information",
+    "question": "How do I get started?",
+    "answer": "Open the chat, choose a suggested question or type your own, then review the matched answer and confidence score.",
+    "variations": [
+      "How can I get started?",
+      "I have a question: How do I get started?"
+    ]
+  },
+  {
+    "category": "Account & Registration",
+    "question": "How do I create an account?",
+    "answer": "Choose Sign Up on the service's official website, enter the requested details, and follow the email-verification instructions. This demo does not create customer accounts.",
+    "variations": [
+      "How can I create an account?",
+      "I have a question: How do I create an account?"
+    ]
+  },
+  {
+    "category": "Account & Registration",
+    "question": "How do I reset my password?",
+    "answer": "Select Forgot Password on the sign-in page, enter the email address linked to your account, and follow the secure reset link sent to your inbox.",
+    "variations": [
+      "How can I reset my password?",
+      "I have a question: How do I reset my password?"
+    ]
+  },
+  {
+    "category": "Account & Registration",
+    "question": "I forgot my password. What should I do?",
+    "answer": "Use the Forgot Password option on the sign-in screen. Check your inbox and spam folder for the reset email, then create a new, unique password.",
+    "variations": [
+      "Please tell me: I forgot my password. What should I do?",
+      "I have a question: I forgot my password. What should I do?"
+    ]
+  },
+  {
+    "category": "Account & Registration",
+    "question": "How can I change my email address?",
+    "answer": "Sign in, open Account Settings, and look for the email or profile section. You may need to verify the new address before it becomes active.",
+    "variations": [
+      "Please tell me: How can I change my email address?",
+      "I have a question: How can I change my email address?"
+    ]
+  },
+  {
+    "category": "Account & Registration",
+    "question": "How do I update my profile?",
+    "answer": "Sign in and open Profile or Account Settings. Edit the fields available to you and save your changes.",
+    "variations": [
+      "How can I update my profile?",
+      "I have a question: How do I update my profile?"
+    ]
+  },
+  {
+    "category": "Account & Registration",
+    "question": "Why am I not receiving a verification email?",
+    "answer": "Check that the email address is correct, inspect spam and promotions folders, and wait a few minutes. If it still does not arrive, request a new message or contact support.",
+    "variations": [
+      "Please tell me: Why am I not receiving a verification email?",
+      "I have a question: Why am I not receiving a verification email?"
+    ]
+  },
+  {
+    "category": "Account & Registration",
+    "question": "Can I use one account on multiple devices?",
+    "answer": "Most services allow you to sign in on multiple devices, subject to their security policies. Review the service's account terms for device limits.",
+    "variations": [
+      "Please tell me: Can I use one account on multiple devices?",
+      "I have a question: Can I use one account on multiple devices?"
+    ]
+  },
+  {
+    "category": "Account & Registration",
+    "question": "How do I delete my account?",
+    "answer": "Open Account Settings and look for a Delete Account option. If it is unavailable, contact support and request account deletion after completing identity verification.",
+    "variations": [
+      "How can I delete my account?",
+      "I have a question: How do I delete my account?"
+    ]
+  },
+  {
+    "category": "Account & Registration",
+    "question": "Why is my account locked?",
+    "answer": "An account may be temporarily locked after repeated unsuccessful sign-in attempts or a security check. Follow the recovery instructions or contact support.",
+    "variations": [
+      "Please tell me: Why is my account locked?",
+      "I have a question: Why is my account locked?"
+    ]
+  },
+  {
+    "category": "Account & Registration",
+    "question": "Can I change my username?",
+    "answer": "If username editing is supported, open Profile Settings and update the username field. Some services restrict username changes or require support assistance.",
+    "variations": [
+      "Please tell me: Can I change my username?",
+      "I have a question: Can I change my username?"
+    ]
+  },
+  {
+    "category": "Products & Services",
+    "question": "What services do you offer?",
+    "answer": "Lumora's demo service provides an AI FAQ assistant, searchable knowledge base, category browsing, conversation history, feedback collection, and usage analytics.",
+    "variations": [
+      "Please tell me: What services do you offer?",
+      "Could you tell me what services do you offer?"
+    ]
+  },
+  {
+    "category": "Products & Services",
+    "question": "How does your platform work?",
+    "answer": "A question is cleaned and vectorised, then compared with FAQ question vectors using cosine similarity. The highest-scoring match is returned when it meets the configured confidence threshold.",
+    "variations": [
+      "Please tell me: How does your platform work?",
+      "I have a question: How does your platform work?"
+    ]
+  },
+  {
+    "category": "Products & Services",
+    "question": "What features are included?",
+    "answer": "The demo includes natural-language FAQ matching, suggested prompts, confidence scores, related FAQs, local conversation history, knowledge-base search, feedback, and analytics.",
+    "variations": [
+      "Please tell me: What features are included?",
+      "Could you tell me what features are included?"
+    ]
+  },
+  {
+    "category": "Products & Services",
+    "question": "Can I customise the assistant?",
+    "answer": "Yes. Update the FAQ JSON dataset, adjust the similarity threshold, and customise the frontend theme and branding to match your organisation.",
+    "variations": [
+      "Please tell me: Can I customise the assistant?",
+      "I have a question: Can I customise the assistant?"
+    ]
+  },
+  {
+    "category": "Products & Services",
+    "question": "Can I add my own FAQs?",
+    "answer": "Yes. Add entries to backend/data/faqs.json using the existing category, question, and answer structure, then restart the backend so the TF-IDF index is rebuilt.",
+    "variations": [
+      "Please tell me: Can I add my own FAQs?",
+      "I have a question: Can I add my own FAQs?"
+    ]
+  },
+  {
+    "category": "Products & Services",
+    "question": "Does Lumora support integrations?",
+    "answer": "This starter project exposes REST API endpoints that can be connected to other systems. Authentication, webhooks, and specific integrations should be added for your environment.",
+    "variations": [
+      "Please tell me: Does Lumora support integrations?",
+      "I have a question: Does Lumora support integrations?"
+    ]
+  },
+  {
+    "category": "Products & Services",
+    "question": "Can I use Lumora on my website?",
+    "answer": "The React frontend can be deployed as a website and connected to the Flask API. Configure the API base URL and CORS allow-list for your production domain.",
+    "variations": [
+      "Please tell me: Can I use Lumora on my website?",
+      "I have a question: Can I use Lumora on my website?"
+    ]
+  },
+  {
+    "category": "Products & Services",
+    "question": "Is there a mobile application?",
+    "answer": "This project is a responsive web application designed to work in mobile browsers. It does not include a separately published iOS or Android app.",
+    "variations": [
+      "Please tell me: Is there a mobile application?",
+      "I have a question: Is there a mobile application?"
+    ]
+  },
+  {
+    "category": "Products & Services",
+    "question": "Can the assistant understand misspellings?",
+    "answer": "TF-IDF can handle some wording variation but is sensitive to unusual misspellings. For stronger typo tolerance, add spell correction or use sentence embeddings.",
+    "variations": [
+      "Please tell me: Can the assistant understand misspellings?",
+      "I have a question: Can the assistant understand misspellings?"
+    ]
+  },
+  {
+    "category": "Products & Services",
+    "question": "Can I export the knowledge base?",
+    "answer": "The FAQ dataset is stored as JSON and can be exported or edited with any text editor. Keep a backup before making changes.",
+    "variations": [
+      "Please tell me: Can I export the knowledge base?",
+      "I have a question: Can I export the knowledge base?"
+    ]
+  },
+  {
+    "category": "Pricing & Payments",
+    "question": "What are your pricing plans?",
+    "answer": "This demonstration does not charge for access and does not define commercial subscription tiers. Add verified plan names, prices, billing periods, and terms before publishing a live service.",
+    "variations": [
+      "Please tell me: What are your pricing plans?",
+      "Could you tell me what are your pricing plans?"
+    ]
+  },
+  {
+    "category": "Pricing & Payments",
+    "question": "Is there a free plan?",
+    "answer": "The local demo is free to run. Any hosted or commercial plan depends on the organisation operating the service.",
+    "variations": [
+      "Please tell me: Is there a free plan?",
+      "I have a question: Is there a free plan?"
+    ]
+  },
+  {
+    "category": "Pricing & Payments",
+    "question": "How can I pay for a subscription?",
+    "answer": "No payment processing is configured in this demo. A live deployment should list accepted payment methods on its official checkout page.",
+    "variations": [
+      "Please tell me: How can I pay for a subscription?",
+      "I have a question: How can I pay for a subscription?"
+    ]
+  },
+  {
+    "category": "Pricing & Payments",
+    "question": "Which payment methods are accepted?",
+    "answer": "Payment methods are not configured in this starter project. Check the provider's official checkout page for current accepted methods.",
+    "variations": [
+      "Please tell me: Which payment methods are accepted?",
+      "I have a question: Which payment methods are accepted?"
+    ]
+  },
+  {
+    "category": "Pricing & Payments",
+    "question": "Where can I find my invoice?",
+    "answer": "This demo does not issue invoices. For a live subscription, invoices are normally available in the billing or account portal.",
+    "variations": [
+      "Please tell me: Where can I find my invoice?",
+      "I have a question: Where can I find my invoice?"
+    ]
+  },
+  {
+    "category": "Pricing & Payments",
+    "question": "Why was my payment declined?",
+    "answer": "A payment may be declined because of insufficient funds, incorrect details, bank restrictions, or a security check. Confirm with your bank and retry using the provider's secure checkout.",
+    "variations": [
+      "Please tell me: Why was my payment declined?",
+      "I have a question: Why was my payment declined?"
+    ]
+  },
+  {
+    "category": "Pricing & Payments",
+    "question": "Can I change my billing cycle?",
+    "answer": "Billing-cycle changes are not configured in this demo. In a live service, open Billing Settings or contact the billing team.",
+    "variations": [
+      "Please tell me: Can I change my billing cycle?",
+      "I have a question: Can I change my billing cycle?"
+    ]
+  },
+  {
+    "category": "Pricing & Payments",
+    "question": "Will my subscription renew automatically?",
+    "answer": "This demo has no subscriptions or automatic renewals. Review the renewal terms shown by the real service before purchasing.",
+    "variations": [
+      "Please tell me: Will my subscription renew automatically?",
+      "I have a question: Will my subscription renew automatically?"
+    ]
+  },
+  {
+    "category": "Pricing & Payments",
+    "question": "Are taxes included in the price?",
+    "answer": "No commercial prices are configured here. A live provider should disclose applicable taxes and the final payable amount before checkout.",
+    "variations": [
+      "Please tell me: Are taxes included in the price?",
+      "I have a question: Are taxes included in the price?"
+    ]
+  },
+  {
+    "category": "Pricing & Payments",
+    "question": "How do I cancel a paid plan?",
+    "answer": "There is no paid plan in this demo. For a real subscription, use the account billing page and review when cancellation takes effect.",
+    "variations": [
+      "How can I cancel a paid plan?",
+      "I have a question: How do I cancel a paid plan?"
+    ]
+  },
+  {
+    "category": "Orders & Delivery",
+    "question": "How can I track my order?",
+    "answer": "Order tracking is not connected to this demo. For a real purchase, open the seller's order page and use the tracking link in your confirmation email.",
+    "variations": [
+      "Please tell me: How can I track my order?",
+      "I have a question: How can I track my order?"
+    ]
+  },
+  {
+    "category": "Orders & Delivery",
+    "question": "Where is my order confirmation?",
+    "answer": "Check the email address used at checkout, including spam and promotions folders. If you cannot find it, contact the seller with your order details.",
+    "variations": [
+      "Please tell me: Where is my order confirmation?",
+      "I have a question: Where is my order confirmation?"
+    ]
+  },
+  {
+    "category": "Orders & Delivery",
+    "question": "How long does delivery take?",
+    "answer": "Delivery timelines depend on the seller, destination, shipping method, and stock availability. Use the estimate shown at checkout or in your dispatch notification.",
+    "variations": [
+      "Please tell me: How long does delivery take?",
+      "I have a question: How long does delivery take?"
+    ]
+  },
+  {
+    "category": "Orders & Delivery",
+    "question": "Can I change my delivery address?",
+    "answer": "Contact the seller as soon as possible. Address changes may not be possible after an order has been packed or handed to the carrier.",
+    "variations": [
+      "Please tell me: Can I change my delivery address?",
+      "I have a question: Can I change my delivery address?"
+    ]
+  },
+  {
+    "category": "Orders & Delivery",
+    "question": "Can I cancel an order?",
+    "answer": "Order cancellation depends on the seller's policy and fulfilment status. Open your order page or contact the seller promptly to request cancellation.",
+    "variations": [
+      "Please tell me: Can I cancel an order?",
+      "I have a question: Can I cancel an order?"
+    ]
+  },
+  {
+    "category": "Orders & Delivery",
+    "question": "What should I do if my package is delayed?",
+    "answer": "Check the latest carrier tracking update and allow for local delivery delays. If the tracking has not changed for an extended period, contact the seller or carrier.",
+    "variations": [
+      "Please tell me: What should I do if my package is delayed?",
+      "Could you tell me what should I do if my package is delayed?"
+    ]
+  },
+  {
+    "category": "Orders & Delivery",
+    "question": "My order arrived damaged. What now?",
+    "answer": "Photograph the packaging and damaged item, keep the original packaging, and contact the seller with your order number and evidence as soon as possible.",
+    "variations": [
+      "Please tell me: My order arrived damaged. What now?",
+      "I have a question: My order arrived damaged. What now?"
+    ]
+  },
+  {
+    "category": "Orders & Delivery",
+    "question": "Can I request express delivery?",
+    "answer": "Express delivery availability depends on the seller and destination. Check the shipping options offered during checkout.",
+    "variations": [
+      "Please tell me: Can I request express delivery?",
+      "I have a question: Can I request express delivery?"
+    ]
+  },
+  {
+    "category": "Orders & Delivery",
+    "question": "Do you deliver internationally?",
+    "answer": "International delivery is not configured in this demo. A real seller should list eligible countries, shipping fees, customs charges, and delivery estimates.",
+    "variations": [
+      "Please tell me: Do you deliver internationally?",
+      "I have a question: Do you deliver internationally?"
+    ]
+  },
+  {
+    "category": "Orders & Delivery",
+    "question": "What if an item is missing from my package?",
+    "answer": "Compare the package contents with your order confirmation and contact the seller. Include your order number and a description of the missing item.",
+    "variations": [
+      "Please tell me: What if an item is missing from my package?",
+      "Could you tell me what if an item is missing from my package?"
+    ]
+  },
+  {
+    "category": "Technical Support",
+    "question": "The website is not loading. What should I do?",
+    "answer": "Refresh the page, check your internet connection, and try a current browser. If the issue continues, clear the site's cache or contact the website administrator.",
+    "variations": [
+      "Please tell me: The website is not loading. What should I do?",
+      "I have a question: The website is not loading. What should I do?"
+    ]
+  },
+  {
+    "category": "Technical Support",
+    "question": "Why is the chatbot not responding?",
+    "answer": "Check that the Flask backend is running and that the frontend API URL points to it. Review the browser console and backend terminal for connection or server errors.",
+    "variations": [
+      "Please tell me: Why is the chatbot not responding?",
+      "I have a question: Why is the chatbot not responding?"
+    ]
+  },
+  {
+    "category": "Technical Support",
+    "question": "How do I report a bug?",
+    "answer": "Record the steps that caused the issue, what you expected, what happened, and any error message. Send those details to the service's support team.",
+    "variations": [
+      "How can I report a bug?",
+      "I have a question: How do I report a bug?"
+    ]
+  },
+  {
+    "category": "Technical Support",
+    "question": "Which browsers are supported?",
+    "answer": "Use a recent version of Chrome, Firefox, Edge, or Safari for the best experience. Older browsers may not support all animations or modern JavaScript features.",
+    "variations": [
+      "Please tell me: Which browsers are supported?",
+      "I have a question: Which browsers are supported?"
+    ]
+  },
+  {
+    "category": "Technical Support",
+    "question": "Why is the response taking a long time?",
+    "answer": "Slow responses can be caused by network latency, server load, or a stopped backend. Check your connection and verify that the API server is healthy.",
+    "variations": [
+      "Please tell me: Why is the response taking a long time?",
+      "I have a question: Why is the response taking a long time?"
+    ]
+  },
+  {
+    "category": "Technical Support",
+    "question": "How do I clear my chat history?",
+    "answer": "Use the Clear Chat control in the assistant. Conversation history in this demo is stored in your browser's local storage.",
+    "variations": [
+      "How can I clear my chat history?",
+      "I have a question: How do I clear my chat history?"
+    ]
+  },
+  {
+    "category": "Technical Support",
+    "question": "Can I use the chatbot on my phone?",
+    "answer": "Yes. The interface is responsive and designed for desktop, tablet, and mobile browser sizes.",
+    "variations": [
+      "Please tell me: Can I use the chatbot on my phone?",
+      "I have a question: Can I use the chatbot on my phone?"
+    ]
+  },
+  {
+    "category": "Technical Support",
+    "question": "Why did the assistant misunderstand my question?",
+    "answer": "The assistant selects the closest FAQ using TF-IDF similarity. Try adding important keywords or phrasing the question differently.",
+    "variations": [
+      "Please tell me: Why did the assistant misunderstand my question?",
+      "I have a question: Why did the assistant misunderstand my question?"
+    ]
+  },
+  {
+    "category": "Technical Support",
+    "question": "What does the confidence score mean?",
+    "answer": "It is the cosine-similarity score between your question and the best matching FAQ question. It is a ranking signal, not a guarantee that an answer is correct.",
+    "variations": [
+      "Please tell me: What does the confidence score mean?",
+      "Could you tell me what does the confidence score mean?"
+    ]
+  },
+  {
+    "category": "Technical Support",
+    "question": "How do I restart the backend?",
+    "answer": "Stop the Flask process with Ctrl+C in its terminal, then run python app.py again from the backend directory with the virtual environment activated.",
+    "variations": [
+      "How can I restart the backend?",
+      "I have a question: How do I restart the backend?"
+    ]
+  },
+  {
+    "category": "Security & Privacy",
+    "question": "Is my personal information secure?",
+    "answer": "This demo stores chat history in your browser and aggregate interaction records in a local SQLite database. Do not enter sensitive personal or payment information.",
+    "variations": [
+      "Please tell me: Is my personal information secure?",
+      "I have a question: Is my personal information secure?"
+    ]
+  },
+  {
+    "category": "Security & Privacy",
+    "question": "Do you store my conversations?",
+    "answer": "The demo stores conversation history locally in the browser and records question text and matching metadata in the backend SQLite database for analytics. Review and adapt retention policies before deployment.",
+    "variations": [
+      "Please tell me: Do you store my conversations?",
+      "I have a question: Do you store my conversations?"
+    ]
+  },
+  {
+    "category": "Security & Privacy",
+    "question": "Can I delete my conversation history?",
+    "answer": "Use Clear Chat to remove the current browser's locally stored conversation history. Backend analytics records are separate and require an administrator-managed retention process.",
+    "variations": [
+      "Please tell me: Can I delete my conversation history?",
+      "I have a question: Can I delete my conversation history?"
+    ]
+  },
+  {
+    "category": "Security & Privacy",
+    "question": "Is my payment information stored?",
+    "answer": "No payment processing or payment-information storage is implemented in this demo. Never submit card details through the chatbot.",
+    "variations": [
+      "Please tell me: Is my payment information stored?",
+      "I have a question: Is my payment information stored?"
+    ]
+  },
+  {
+    "category": "Security & Privacy",
+    "question": "Who can see my questions?",
+    "answer": "In this local demo, questions sent to the backend are recorded in its local analytics database. Restrict server and database access appropriately before deployment.",
+    "variations": [
+      "Please tell me: Who can see my questions?",
+      "I have a question: Who can see my questions?"
+    ]
+  },
+  {
+    "category": "Security & Privacy",
+    "question": "Does Lumora use cookies?",
+    "answer": "The demo uses browser local storage for conversation history and does not require an account cookie. Hosting infrastructure may use its own necessary cookies.",
+    "variations": [
+      "Please tell me: Does Lumora use cookies?",
+      "I have a question: Does Lumora use cookies?"
+    ]
+  },
+  {
+    "category": "Security & Privacy",
+    "question": "How do I report a security issue?",
+    "answer": "Do not publish exploit details. Contact the organisation's designated security contact with a concise description and safe reproduction steps.",
+    "variations": [
+      "How can I report a security issue?",
+      "I have a question: How do I report a security issue?"
+    ]
+  },
+  {
+    "category": "Security & Privacy",
+    "question": "Can I request my data?",
+    "answer": "This demo has no identity-verification or data-export workflow. A production operator should provide a documented privacy contact and process for data requests.",
+    "variations": [
+      "Please tell me: Can I request my data?",
+      "I have a question: Can I request my data?"
+    ]
+  },
+  {
+    "category": "Security & Privacy",
+    "question": "Is the connection encrypted?",
+    "answer": "Local development may use plain HTTP. Production deployments should use HTTPS with a valid TLS certificate and secure hosting configuration.",
+    "variations": [
+      "Please tell me: Is the connection encrypted?",
+      "I have a question: Is the connection encrypted?"
+    ]
+  },
+  {
+    "category": "Security & Privacy",
+    "question": "Should I share passwords with the chatbot?",
+    "answer": "No. Never share passwords, one-time codes, payment card details, or other secrets in a support chat.",
+    "variations": [
+      "Please tell me: Should I share passwords with the chatbot?",
+      "I have a question: Should I share passwords with the chatbot?"
+    ]
+  },
+  {
+    "category": "Refunds & Cancellations",
+    "question": "What is your refund policy?",
+    "answer": "This demo does not sell products or collect payments, so it has no active refund policy. A live business should publish clear eligibility, time limits, and refund timelines.",
+    "variations": [
+      "Please tell me: What is your refund policy?",
+      "Could you tell me what is your refund policy?"
+    ]
+  },
+  {
+    "category": "Refunds & Cancellations",
+    "question": "How do I request a refund?",
+    "answer": "For a real purchase, contact the seller through its official support channel with your order number, purchase date, and reason for the request.",
+    "variations": [
+      "How can I request a refund?",
+      "I have a question: How do I request a refund?"
+    ]
+  },
+  {
+    "category": "Refunds & Cancellations",
+    "question": "How long do refunds take?",
+    "answer": "Refund timing depends on the seller, payment provider, and bank. Ask the merchant for its current processing estimate and check your original payment method.",
+    "variations": [
+      "Please tell me: How long do refunds take?",
+      "I have a question: How long do refunds take?"
+    ]
+  },
+  {
+    "category": "Refunds & Cancellations",
+    "question": "Can I get a refund after cancellation?",
+    "answer": "Eligibility depends on the service's terms and whether the order or subscription has already been fulfilled. Review the cancellation and refund policy.",
+    "variations": [
+      "Please tell me: Can I get a refund after cancellation?",
+      "I have a question: Can I get a refund after cancellation?"
+    ]
+  },
+  {
+    "category": "Refunds & Cancellations",
+    "question": "Can I exchange an item instead of a refund?",
+    "answer": "Exchange availability depends on the seller's returns policy and stock. Contact the seller with your order details to ask about available options.",
+    "variations": [
+      "Please tell me: Can I exchange an item instead of a refund?",
+      "I have a question: Can I exchange an item instead of a refund?"
+    ]
+  },
+  {
+    "category": "Refunds & Cancellations",
+    "question": "My refund has not arrived. What should I do?",
+    "answer": "Confirm that the merchant has processed the refund and ask for its reference number. Then check with your bank or payment provider for posting times.",
+    "variations": [
+      "Please tell me: My refund has not arrived. What should I do?",
+      "I have a question: My refund has not arrived. What should I do?"
+    ]
+  },
+  {
+    "category": "Refunds & Cancellations",
+    "question": "Are shipping fees refundable?",
+    "answer": "Shipping-fee refunds depend on the seller's policy and the reason for return. Review the terms or ask the merchant before sending an item back.",
+    "variations": [
+      "Please tell me: Are shipping fees refundable?",
+      "I have a question: Are shipping fees refundable?"
+    ]
+  },
+  {
+    "category": "Refunds & Cancellations",
+    "question": "How do I stop automatic renewal?",
+    "answer": "This demo has no recurring billing. For a real service, turn off renewal in Billing Settings and save or confirm the change.",
+    "variations": [
+      "How can I stop automatic renewal?",
+      "I have a question: How do I stop automatic renewal?"
+    ]
+  },
+  {
+    "category": "Refunds & Cancellations",
+    "question": "Can I cancel a service immediately?",
+    "answer": "Cancellation timing depends on the service agreement. Check whether access ends immediately or at the end of the current billing period.",
+    "variations": [
+      "Please tell me: Can I cancel a service immediately?",
+      "I have a question: Can I cancel a service immediately?"
+    ]
+  },
+  {
+    "category": "Refunds & Cancellations",
+    "question": "What if my refund request is rejected?",
+    "answer": "Ask the seller for the reason and the policy clause used. If you believe the decision is incorrect, follow its appeal process or contact your payment provider.",
+    "variations": [
+      "Please tell me: What if my refund request is rejected?",
+      "Could you tell me what if my refund request is rejected?"
+    ]
+  },
+  {
+    "category": "General Information",
+    "question": "Where can I find product updates?",
+    "answer": "Check the service's official announcements or release-notes page. This demo does not publish live product updates.",
+    "variations": [
+      "Please explain: Where can I find product updates?",
+      "I want to know: Where can I find product updates?"
+    ]
+  },
+  {
+    "category": "General Information",
+    "question": "Is Lumora easy to use?",
+    "answer": "The interface is designed around a simple chat flow, searchable FAQs, category filters, and clear confidence indicators.",
+    "variations": [
+      "Please explain: Is Lumora easy to use?",
+      "I want to know: Is Lumora easy to use?"
+    ]
+  },
+  {
+    "category": "General Information",
+    "question": "Can I give feedback about an answer?",
+    "answer": "Yes. Use the Helpful or Not Helpful controls below an assistant response. Feedback is recorded by the demo backend.",
+    "variations": [
+      "Please explain: Can I give feedback about an answer?",
+      "I want to know: Can I give feedback about an answer?"
+    ]
+  },
+  {
+    "category": "Account & Registration",
+    "question": "Can I change my registered phone number?",
+    "answer": "If phone-number editing is supported, update it in Account Settings and complete any verification step. This demo does not manage user profiles.",
+    "variations": [
+      "Please explain: Can I change my registered phone number?",
+      "I want to know: Can I change my registered phone number?"
+    ]
+  },
+  {
+    "category": "Account & Registration",
+    "question": "Why can't I sign in?",
+    "answer": "Check your email and password, confirm that caps lock is off, and use password recovery if needed. Contact the service operator if the issue persists.",
+    "variations": [
+      "Please explain: Why can't I sign in?",
+      "I want to know: Why can't I sign in?"
+    ]
+  },
+  {
+    "category": "Account & Registration",
+    "question": "How do I verify my account?",
+    "answer": "Open the verification email and follow its link. If the link has expired, request a new verification email from the sign-in page.",
+    "variations": [
+      "How can I verify my account?",
+      "I want to know: How do I verify my account?"
+    ]
+  },
+  {
+    "category": "Products & Services",
+    "question": "Can I customise FAQ categories?",
+    "answer": "Yes. Edit the category values in the JSON knowledge base and keep category names consistent across entries.",
+    "variations": [
+      "Please explain: Can I customise FAQ categories?",
+      "I want to know: Can I customise FAQ categories?"
+    ]
+  },
+  {
+    "category": "Products & Services",
+    "question": "How often is the FAQ index updated?",
+    "answer": "The index is rebuilt when the Flask application starts. Restart the backend after editing the FAQ JSON file.",
+    "variations": [
+      "Please explain: How often is the FAQ index updated?",
+      "I want to know: How often is the FAQ index updated?"
+    ]
+  },
+  {
+    "category": "Products & Services",
+    "question": "Can Lumora answer questions outside the FAQ?",
+    "answer": "It only returns a knowledge-base answer when the best similarity score reaches the configured threshold. Otherwise it safely asks the user to rephrase or contact support.",
+    "variations": [
+      "Please explain: Can Lumora answer questions outside the FAQ?",
+      "I want to know: Can Lumora answer questions outside the FAQ?"
+    ]
+  },
+  {
+    "category": "Pricing & Payments",
+    "question": "Do you offer student discounts?",
+    "answer": "No commercial discounts are configured in this demo. A live provider should publish eligibility and discount terms on its pricing page.",
+    "variations": [
+      "Please explain: Do you offer student discounts?",
+      "I want to know: Do you offer student discounts?"
+    ]
+  },
+  {
+    "category": "Pricing & Payments",
+    "question": "Can I get a payment receipt?",
+    "answer": "This demo does not process payments or generate receipts. For a real purchase, check the billing portal or confirmation email.",
+    "variations": [
+      "Please explain: Can I get a payment receipt?",
+      "I want to know: Can I get a payment receipt?"
+    ]
+  },
+  {
+    "category": "Pricing & Payments",
+    "question": "Can I change my payment method?",
+    "answer": "Payment-method management is not implemented here. A live service should provide a secure billing portal for payment updates.",
+    "variations": [
+      "Please explain: Can I change my payment method?",
+      "I want to know: Can I change my payment method?"
+    ]
+  },
+  {
+    "category": "Orders & Delivery",
+    "question": "Can I return an item?",
+    "answer": "Return eligibility and time limits depend on the seller's policy. Contact the seller before shipping an item back.",
+    "variations": [
+      "Please explain: Can I return an item?",
+      "I want to know: Can I return an item?"
+    ]
+  },
+  {
+    "category": "Orders & Delivery",
+    "question": "What if tracking says delivered but I have not received it?",
+    "answer": "Check nearby delivery locations and ask household members or reception. Then contact the carrier and seller to open an investigation.",
+    "variations": [
+      "Please explain: What if tracking says delivered but I have not received it?",
+      "I want to know: What if tracking says delivered but I have not received it?"
+    ]
+  },
+  {
+    "category": "Orders & Delivery",
+    "question": "Do I need to sign for delivery?",
+    "answer": "Signature requirements vary by carrier, item, and shipping option. Review the tracking page for delivery instructions.",
+    "variations": [
+      "Please explain: Do I need to sign for delivery?",
+      "I want to know: Do I need to sign for delivery?"
+    ]
+  },
+  {
+    "category": "Technical Support",
+    "question": "How do I update my browser?",
+    "answer": "Open your browser's About or Settings page and install the latest stable update, then restart the browser.",
+    "variations": [
+      "How can I update my browser?",
+      "I want to know: How do I update my browser?"
+    ]
+  },
+  {
+    "category": "Technical Support",
+    "question": "Why is the search returning no results?",
+    "answer": "Try shorter keywords, check spelling, or choose a category. Search matches FAQ question and variation text.",
+    "variations": [
+      "Please explain: Why is the search returning no results?",
+      "I want to know: Why is the search returning no results?"
+    ]
+  },
+  {
+    "category": "Technical Support",
+    "question": "Can I use the service without JavaScript?",
+    "answer": "The React interface requires JavaScript. Enable it in your browser to use the chat and interactive knowledge-base features.",
+    "variations": [
+      "Please explain: Can I use the service without JavaScript?",
+      "I want to know: Can I use the service without JavaScript?"
+    ]
+  },
+  {
+    "category": "Security & Privacy",
+    "question": "How long is data retained?",
+    "answer": "The demo does not automatically purge SQLite analytics records. A production operator should define and implement a retention schedule.",
+    "variations": [
+      "Please explain: How long is data retained?",
+      "I want to know: How long is data retained?"
+    ]
+  },
+  {
+    "category": "Security & Privacy",
+    "question": "Can I send confidential documents in chat?",
+    "answer": "No. This demo is designed for FAQ questions, not confidential files. Avoid sharing sensitive or proprietary information.",
+    "variations": [
+      "Please explain: Can I send confidential documents in chat?",
+      "I want to know: Can I send confidential documents in chat?"
+    ]
+  },
+  {
+    "category": "Security & Privacy",
+    "question": "Does the chatbot ask for one-time passwords?",
+    "answer": "No. Never share one-time passwords or authentication codes in a chatbot conversation.",
+    "variations": [
+      "Please explain: Does the chatbot ask for one-time passwords?",
+      "I want to know: Does the chatbot ask for one-time passwords?"
+    ]
+  },
+  {
+    "category": "Refunds & Cancellations",
+    "question": "Do I need a receipt to request a refund?",
+    "answer": "A seller may request an order number, receipt, or proof of purchase. Check the merchant's return instructions.",
+    "variations": [
+      "Please explain: Do I need a receipt to request a refund?",
+      "I want to know: Do I need a receipt to request a refund?"
+    ]
+  },
+  {
+    "category": "Refunds & Cancellations",
+    "question": "Can I return a sale item?",
+    "answer": "Sale-item return eligibility depends on local law and the seller's published policy. Review the terms that applied when you purchased.",
+    "variations": [
+      "Please explain: Can I return a sale item?",
+      "I want to know: Can I return a sale item?"
+    ]
+  },
+  {
+    "category": "Refunds & Cancellations",
+    "question": "Will cancelling delete my account?",
+    "answer": "Cancelling a subscription and deleting an account are usually separate actions. Review the account settings and service terms.",
+    "variations": [
+      "Please explain: Will cancelling delete my account?",
+      "I want to know: Will cancelling delete my account?"
+    ]
+  }
+]

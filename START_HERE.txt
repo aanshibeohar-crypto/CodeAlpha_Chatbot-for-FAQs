@@ -1,0 +1,43 @@
+LUMORA AI — CLEAN START (Ubuntu / Linux)
+
+IMPORTANT: Extract this ZIP into a NEW folder. Do not merge it into your old
+lumora-ai folder. This package uses frontend port 5180 to avoid the old Vite
+servers on ports 5173, 5174 and 5175.
+
+1. Extract the ZIP.
+2. Open the newly extracted lumora-ai folder in VS Code.
+
+3. Terminal 1 — backend:
+   cd ~/Downloads/lumora-ai
+   chmod +x run_backend.sh run_frontend.sh
+   ./run_backend.sh
+
+4. Terminal 2 — frontend:
+   cd ~/Downloads/lumora-ai
+   ./run_frontend.sh
+
+5. Open exactly:
+   http://127.0.0.1:5180
+
+The first setup needs internet to install npm and Python dependencies.
+Do not run npm from the project root; the launcher enters frontend automatically.
+
+If port 5180 is already in use:
+   sudo fuser -k 5180/tcp
+Then run ./run_frontend.sh again.
+
+Backend health check:
+   http://127.0.0.1:5001/api/health
+
+AI answers:
+- The saved FAQ knowledge base can work without Ollama.
+- Open-ended generated answers require a configured AI provider.
+- For local AI, install Ollama and download the configured model once:
+    ollama pull qwen2.5:3b
+  Then keep Ollama running and restart the backend.
+- Alternatively, add an API key in backend/.env. Never put the key in frontend files.
+
+Troubleshooting:
+- If npm/pip reports DNS or network errors, restore internet access and rerun.
+- Do not open an old browser tab on ports 5173, 5174 or 5175.
+- If needed, use Ctrl+Shift+R on the new 127.0.0.1:5180 page.
